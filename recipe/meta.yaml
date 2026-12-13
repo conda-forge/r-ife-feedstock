@@ -3,7 +3,7 @@
 
 package:
   name: r-ife
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 7c8b34846b6cfda48ba0027b1c5b6f95caf58e2a24d047f2a1cbcbe789011565
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
